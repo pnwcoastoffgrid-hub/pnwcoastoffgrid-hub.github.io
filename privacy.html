@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy for sevenstreams-247 and bleepblorp-chat</title>
+<title>Privacy Policy | PNW Coast Off-Grid</title>
+<meta name="description" content="Privacy Policy for the PNW Coast Off-Grid website, live streams, contests and channel tools.">
 <style>
-:root { color-scheme: dark; --bg: #070b08; --text: #e7f6ea; --muted: #b7cfc0; --accent: #39ff14; }
+:root { color-scheme: dark; --bg: #070b08; --text: #e7f6ea; --muted: #b7cfc0; --accent: #39ff14; --line: #1d2b21; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.6; }
 main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
@@ -14,6 +15,10 @@ h2 { font-size: 1.05rem; color: var(--accent); margin: 1.5rem 0 0.4rem; }
 a { color: var(--accent); }
 .date { color: var(--muted); margin-top: 0; }
 nav ul { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; padding: 0; margin: 0 0 1.5rem; list-style: none; }
+table { border-collapse: collapse; margin: 0.5rem 0 1rem; }
+th, td { text-align: left; padding: 0.35rem 1.5rem 0.35rem 0; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+li { margin-bottom: 0.25rem; }
 </style>
 </head>
 <body>
@@ -21,41 +26,112 @@ nav ul { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; padding: 0; margi
 <nav>
 <ul>
 <li><a href="index.html">Home</a></li>
+<li><a href="quiz-rules.html">Quiz rules</a></li>
+<li><a href="pnl-challenge-rules.html">PNL Challenge rules</a></li>
+<li><a href="chatcall-rules.html">Chat Call rules</a></li>
 <li><a href="privacy.html">Privacy policy</a></li>
 <li><a href="terms.html">Terms of service</a></li>
 </ul>
 </nav>
-<h1>Privacy Policy for sevenstreams-247 and bleepblorp-chat</h1>
-<p class="date">Effective date: October 5, 2026</p>
-<p>sevenstreams-247 and bleepblorp-chat are private tools operated by the owner of the PNW Coast Off-Grid YouTube channel. Both apps use YouTube API Services. sevenstreams-247 manages that channel's own live broadcasts. bleepblorp-chat reads live chat on those broadcasts and posts replies as Bleep Blorp Bot. Only the channel owner authorizes them. Viewers do not sign in.</p>
+<h1>Privacy Policy</h1>
+
+<p class="date">Effective date: December 5, 2026</p>
+
+<p>This policy covers pnwcoastoffgrid.com, its subdomains challenge.pnwcoastoffgrid.com and data.pnwcoastoffgrid.com, the Official Rules pages hosted on GitHub Pages, and the tools that run the PNW Coast Off-Grid YouTube channel's live streams, contests and public channel numbers:</p>
+
+<ul>
+<li>sevenstreams-247 manages the channel's own live broadcasts.</li>
+<li>bleepblorp-chat reads live chat on those broadcasts and replies as the channel's chat assistants, Bleep (Kalshi live) and Blorp (Polymarket live). It also runs the Weekly Chat Quiz and the Chat Call, and links PNL Challenge entries to YouTube channels.</li>
+<li>The PNL Challenge app runs the Weekly Paper Trading PNL Challenge, one competition with Kalshi and Polymarket US entries on one combined leaderboard. It does not use YouTube API Services itself. Its server calls only the Kalshi and Polymarket market-data services.</li>
+<li>pnw-channel-stats reads the channel's own statistics for the Partnerships page.</li>
+</ul>
+
+<p>All of them are operated by the channel owner. Viewers do not sign in to any of them with a Google account.</p>
 
 <h2>YouTube API Services</h2>
-<p>Both sevenstreams-247 and bleepblorp-chat use YouTube API Services. Use of YouTube data is also described by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (<a href="http://www.google.com/policies/privacy">http://www.google.com/policies/privacy</a>) and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+<p>sevenstreams-247, bleepblorp-chat and pnw-channel-stats use YouTube API Services. Use of YouTube data is also described by the Google Privacy Policy (<a href="http://www.google.com/policies/privacy">http://www.google.com/policies/privacy</a>) and the YouTube Terms of Service (<a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>).</p>
 
 <h2>What YouTube data is accessed</h2>
-<p>sevenstreams-247, with the channel owner's authorization, accesses the owner's live broadcasts and live streams: broadcast and stream ids, titles, descriptions, privacy status, thumbnails, and broadcast status. It creates and binds broadcasts, transitions them, updates titles, descriptions, and privacy, sets thumbnails, and inserts ad-break cuepoints on the owner's own live broadcast. YouTube, not this app, serves those ads on the stream.</p>
-<p>bleepblorp-chat, with the channel owner's authorization, accesses the live video id and active live chat id, public upload titles when a viewer asks what the channel has posted, and live chat messages on the owner's streams (author display name, channel id, message text, and membership badge). It posts replies into that live chat as Bleep Blorp Bot.</p>
-<p>The apps use this data to run the daily live broadcast and to answer viewers in that chat. They do not use it for advertising profiles, and they do not sell it.</p>
+
+<p>sevenstreams-247, with the channel owner's authorization, accesses the owner's live broadcasts and streams: broadcast and stream ids, titles, descriptions, privacy status, thumbnails and broadcast status. It creates, binds and transitions broadcasts, updates titles, descriptions and privacy, sets thumbnails, and inserts ad-break cuepoints on the owner's own broadcasts. YouTube, not this tool, serves those ads.</p>
+
+<p>bleepblorp-chat, with the channel owner's authorization, accesses the live video id and live chat id, public upload titles when a viewer asks what the channel has posted, and live chat messages on the owner's streams (author display name, channel id, message text, membership and moderator badges). It posts replies into that chat. When an entrant types !link and a one-time code in live chat, bleepblorp-chat passes that message's channel id and display name to the PNL Challenge, to link the entry to that YouTube channel.</p>
+
+<p>pnw-channel-stats, with the channel owner's authorization, has read-only access to the channel's own statistics. It keeps totals only, such as subscribers, views and watch time, with nothing that identifies a viewer. The totals are replaced daily and feed the numbers on the Partnerships page.</p>
+
+<h2>What we collect from viewers and contest entrants</h2>
+
+<ul>
+<li>Chat memory: Bleep and Blorp keep a short history of recent chat and of past conversations with each viewer, plus a short profile and notes (for example a nickname the viewer asked to be called), so their replies make sense. Chat history is kept 30 days. A viewer's profile and notes are kept while they keep chatting, and are deleted 30 days after they were last seen in chat.</li>
+<li>Weekly Chat Quiz and Chat Call: the answers and calls typed in live chat, with the display name and channel id, to score them and show leaderboards and streaks.</li>
+<li>Problem reports: when a viewer reports a problem in chat, the message, display name and channel id are kept for 30 days so the channel owner can fix it.</li>
+<li>PNL Challenge: the YouTube channel linked with !link, an optional nickname, the confirmation that the entrant is a US resident aged 18 or older, and the strategy settings entered on the challenge page. Strategies are paper-traded only. No money is placed in any market, and entrants do not need a Kalshi or Polymarket account.</li>
+<li>Prize winners and bonus recipients only: a payment handle. PNL Challenge winners give a Venmo or PayPal handle through a private prompt on the challenge page, or by email if the page can't be used. Weekly Chat Quiz winners claim by email with a PayPal, Venmo or Cash App handle or payment link. Chat Call Streak Challenge winners claim by email the same way, with a Venmo or PayPal handle. Handles are used only to send prizes. Viewers who receive a bonus from a donated prize (see the Official Rules) give a payment handle the same way. A PNL Challenge winner's handle is stored encrypted and reused for later prizes until the winner removes it on the challenge page or types !forgetme. Handles already used to send a prize stay in the prize records.</li>
+<li>Prize winners only, once their prizes from the channel reach $1,500 in a calendar year: a completed IRS Form W-9, which the tax rules require before further prizes are paid. It is used only for tax reporting.</li>
+</ul>
+
+<p>Leaderboards show display names (or the chosen nickname), scores, streaks and paper results publicly, on the lives and on this site. Payment handles and tax forms are never shown.</p>
+
+<h2>Website visitors</h2>
+
+<p>The website shows live-stream thumbnails loaded directly from YouTube (i.ytimg.com), so YouTube receives the visitor's IP address and browser details when those images load. YouTube's own privacy policy covers that data.</p>
+
+<h2>Technical logs</h2>
+
+<p>Our hosting and network providers (Cloudflare and Vultr) may keep basic technical logs, such as IP addresses and request times, for security and troubleshooting, for a limited time.</p>
 
 <h2>What is stored, and for how long</h2>
-<p>Authorization tokens for the channel owner are stored on the owner's private server for as long as that authorization stays active, and only to call YouTube API Services for the purposes on this page. Other stored YouTube API data, including broadcast details and live chat records, is kept only as long as needed to operate the apps and for no longer than 30 days. After 30 days it is deleted or refreshed from YouTube.</p>
-<p>Live chat records stored for bleepblorp-chat are the viewer's channel id, display name, message text, and the reply that was posted. They stay on the owner's private server. They are not sold and they are not given to other viewers.</p>
 
-<h2>How the data is used and shared</h2>
-<p>The channel owner is the only person who operates these apps. YouTube receives the API requests the apps make, because that is how YouTube API Services work.</p>
-<p>bleepblorp-chat sends the chat message text, and the display name needed to reply, to Anthropic so it can draft the reply. Anthropic does not receive YouTube credentials or authorization tokens. sevenstreams-247 does not send viewer data to Anthropic.</p>
-<p>The apps do not allow other parties to serve advertisements or other content inside the apps. They do not place, access, or recognize cookies or similar technology on viewers' devices or browsers. The public pages on this site are static and do not set cookies.</p>
+<p>Authorization tokens for the channel owner are stored on the owner's private server while that authorization stays active, and are used only for the purposes on this page.</p>
+
+<p>Live chat records (channel id, display name, message text and the reply posted), problem reports and other YouTube API data are kept no longer than 30 days, then deleted or refreshed from YouTube. A viewer's profile and notes are deleted 30 days after the viewer was last seen in chat. Leaderboard and contest records kept longer than 30 days (for example an all-time top streak) have their display name refreshed from YouTube at least every 30 days, or are removed. Channel statistics totals are replaced daily.</p>
+
+<p>Prize and bonus records (YouTube handle, payment handle, amount and date) and any W-9 are kept for tax and business records for as long as the law requires, including after a viewer uses !forgetme.</p>
+
+<h2>How data is used and shared</h2>
+
+<p>The channel owner is the only person who operates these tools. YouTube receives the API requests the tools make, because that is how YouTube API Services work. Viewer data is never sold and is not used for advertising profiles. Our applications do not allow other parties to serve advertisements or other content inside the applications. We share information only if required by law or to protect our rights and the safety of our community.</p>
+
+<p><strong>Service providers.</strong> Each receives only what it needs for its part:</p>
+
+<ul>
+<li>Anthropic: bleepblorp-chat sends chat message text, and the display name needed to reply, so Anthropic can draft the reply. Anthropic does not receive YouTube credentials or tokens, and it does not use this information to train its models. The voices of Bleep and Blorp are generated on the owner's server.</li>
+<li>Gmail (Google): receives prize claims and messages sent to <a href="mailto:pnwcoastoffgrid@gmail.com">pnwcoastoffgrid@gmail.com</a>.</li>
+<li>PayPal, Venmo and Cash App: receive the payment handle and amount to send a prize.</li>
+<li>Plaid: connects the channel's bank and payment-app accounts to its private bookkeeping, which records the prizes and bonuses paid.</li>
+<li>Vultr: hosts the owner's private server, where the tools and their data run.</li>
+<li>Cloudflare: hosts pnwcoastoffgrid.com and its subdomains.</li>
+<li>GitHub Pages: hosts the Official Rules pages.</li>
+</ul>
+
+<p>Prizes are reported to the IRS as the law requires.</p>
+
+<h2>Cookies</h2>
+
+<p>The tools do not place, access or recognize cookies on viewers' devices. The pages of this site set no advertising or tracking cookies. Cloudflare may set a strictly necessary security cookie. The challenge page uses one strictly necessary cookie to keep an entrant's linked session, for up to 90 days.</p>
+
+<h2>Children</h2>
+
+<p>These tools and this site are not directed to children under 13, and we do not knowingly collect their information. Contest prizes are for people 18 and older only. If you believe a child under 13 has given us information, email <a href="mailto:pnwcoastoffgrid@gmail.com">pnwcoastoffgrid@gmail.com</a> and it will be deleted.</p>
 
 <h2>Deletion</h2>
-<p>A viewer can delete the chat data stored about them by typing <strong>!forgetme</strong> in the live chat. bleepblorp-chat then deletes that viewer's stored profile, notes, prior chat records, and question history on the owner's server immediately. Deleting data stored by these apps does not delete anything stored by YouTube. To delete data on YouTube, use YouTube itself.</p>
-<p>Anyone can also email <a href="mailto:pnwcoastoffgrid@gmail.com">pnwcoastoffgrid@gmail.com</a> and ask for stored data about them to be deleted. That request is completed as soon as possible and within 7 days.</p>
-<p>The channel owner can revoke either app's access to the Google account at any time on the Google Account permissions page: <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> (the same controls are at <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>). After access is revoked there, stored YouTube API data that was kept under that authorization is deleted within 30 days. If the owner asks for an app to be disconnected directly, that stored data is deleted within 7 days.</p>
+
+<p>Type !forgetme in the live chat and bleepblorp-chat immediately deletes the stored profile, notes, chat memory, chat records, problem reports, quiz points and contest history for that viewer, removes them from the leaderboards, and removes their PNL Challenge link and stored payment handle. A prize that was already announced can still be claimed. Anyone can also email <a href="mailto:pnwcoastoffgrid@gmail.com">pnwcoastoffgrid@gmail.com</a> to have stored data about them deleted, including a PNL Challenge entry or a payment handle that hasn't been used for a prize. This is done as soon as possible and within 7 days. Prize and bonus records and W-9s are kept as described above. Deleting data here does not delete anything stored by YouTube; use YouTube for that.</p>
+
+<p>The channel owner can revoke these tools' access at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> (also at <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>). Stored YouTube API data kept under that authorization is then deleted within 30 days, or within 7 days if the owner asks for a tool to be disconnected directly.</p>
 
 <h2>Google API Services</h2>
-<p>The use and transfer of information received from Google APIs by sevenstreams-247 and bleepblorp-chat adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<p>The use and transfer of information received from Google APIs by these tools adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+<h2>Changes</h2>
+
+<p>This policy may be updated by posting a revised version on this page with a new effective date.</p>
 
 <h2>Contact</h2>
-<p>Questions or complaints about these privacy practices: <a href="mailto:pnwcoastoffgrid@gmail.com">pnwcoastoffgrid@gmail.com</a></p>
+
+<p><a href="mailto:pnwcoastoffgrid@gmail.com">pnwcoastoffgrid@gmail.com</a></p>
 </main>
 </body>
 </html>
